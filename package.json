@@ -20,7 +20,7 @@
   "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "csv": "^6.6.4",
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   },
   "devDependencies": {
     "eslint": "^10.16.0",
